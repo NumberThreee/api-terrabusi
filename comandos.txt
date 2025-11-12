@@ -1,0 +1,31 @@
+COMANDOS:
+escuchar json en puerto 3000 = npx json-server --watch terrabusi.json --port 3000
+dejar de escuchar = Press CTRL-C to stop
+
+---------------------------------------------------------------------------------
+
+CONFIGURAR GIT:
+
+$ git config --global user.name "John Doe"
+
+$ git config --global user.email johndoe@example.com
+
+--------------------------------------------------------------------------------
+
+SCRIPTS JAVASCRIPT TEST:
+
+const jsonData = pm.response.json();
+
+pm.test("El codigo de estado es 200", function(){
+    pm.response.to.have.status(200);
+})
+
+pm.test("El codigo Json es un código válido", function(){
+    pm.response.to.be.json;
+})
+
+pm.test("El segundo producto es Galletita Oreo", function(){
+    pm.expect(jsonData[1].producto).to.eql("Galletita Oreo");
+})
+
+-------------------------------------------------------------------------------

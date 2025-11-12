@@ -1,0 +1,100 @@
+{
+  "empresa": "Terrabusi",
+  "ciudad_origen": "Buenos Aires",
+  "direccion": "Av. Siempre Viva 123",
+  "correo": "terrabusi@terrabusi.com",
+  "telefono": "+54 11 1234-5678",
+  "inauguracion": "1911-05-15",
+  "productos": [
+    {
+      "producto": "Galletita Oreo",
+      "sabor": "Chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ],
+      "id": "667e"
+    },
+    {
+      "producto": "Galletita Oreo",
+      "sabor": "Chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ],
+      "id": "21f8"
+    },
+    {
+      "producto": "Pepas",
+      "sabor": "Membrillo y glaceado",
+      "peso": [
+        "250g",
+        "450g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": false,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ],
+      "id": "080b"
+    },
+    {
+      "producto": "Galletita Oreo",
+      "sabor": "Chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": false
+        }
+      ],
+      "id": "0ef4"
+    },
+    {
+      "id": "1485",
+      "producto": "Coquitas",
+      "sabor": "vainilla",
+      "peso": [
+        "100g",
+        "200g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite_vegetal": true
+        }
+      ]
+    }
+  ]
+}
